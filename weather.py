@@ -8,11 +8,11 @@ days = [
 ]
 
 def min_max(data):
-    return min(d[1] for d in data), max(d[1] for d in data)
+    return (min(d[1] for d in data), max(d[1] for d in data)) if data else (0, 0)
 
 print("Мин, макс:", min_max(days))
 
 def average(data):
-    return sum(d[1] for d in data) / len(data)
+    return sum(d[1] for d in data) / len(data) if data else 0
 
 print("Орташа:", average(days))
