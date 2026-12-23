@@ -13,5 +13,5 @@ def min_max(data):
 print("Мин, макс:", min_max(days))
 
 def average(data):
- return round(sum(d[1] for d in data) / len(data), 1) if data else 0
+    return round(sum(d[1] for d in data) / len(data), 1) if data else 0
 print("Орташа:", average(days))
