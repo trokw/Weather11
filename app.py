@@ -34,5 +34,7 @@ def refresh():
 refresh()
 import chart
 updates.append(chart.create(root, days))
+import form
+form.create(root, days, refresh)
 # EXTRA
 root.mainloop()
