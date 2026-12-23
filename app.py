@@ -32,5 +32,7 @@ def refresh():
         update()
 
 refresh()
+import chart
+updates.append(chart.create(root, days))
 # EXTRA
 root.mainloop()
