@@ -6,3 +6,8 @@ days = [
     ("04.12", 0, "жаңбыр"),
     ("05.12", -10, "ашық"),
 ]
+
+def min_max(data):
+    return min(d[1] for d in data), max(d[1] for d in data)
+
+print("Мин, макс:", min_max(days))
